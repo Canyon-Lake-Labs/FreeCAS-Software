@@ -1,0 +1,10 @@
+10 REM HI-LO
+20 LET N = INT(RND(100)) + 1
+30 PRINT "Guess my number 1-100"
+40 INPUT "G", G
+50 IF G = N THEN 90
+60 IF G < N THEN PRINT "Higher"
+70 IF G > N THEN PRINT "Lower"
+80 GOTO 40
+90 PRINT "Correct!"
+100 END

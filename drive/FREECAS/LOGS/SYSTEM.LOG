@@ -1,0 +1,151 @@
+2026-11-21 01:58:07 process.start EVENTLOG (102)
+2026-11-21 01:58:07 service.start EVENTLOG
+2026-11-21 01:58:07 process.start FCREGISTRY (103)
+2026-11-21 01:58:07 service.start FCREGISTRY
+2026-11-21 01:58:07 process.start NETSVC (104)
+2026-11-21 01:58:07 service.start NETSVC
+2026-11-21 01:58:07 boot complete
+2026-11-21 01:58:12 process.start EVENTLOG (102)
+2026-11-21 01:58:12 service.start EVENTLOG
+2026-11-21 01:58:12 process.start FCREGISTRY (103)
+2026-11-21 01:58:12 service.start FCREGISTRY
+2026-11-21 01:58:12 process.start NETSVC (104)
+2026-11-21 01:58:12 service.start NETSVC
+2026-11-21 01:58:12 boot complete
+2026-11-21 01:58:20 process.start EVENTLOG (102)
+2026-11-21 01:58:20 service.start EVENTLOG
+2026-11-21 01:58:20 process.start FCREGISTRY (103)
+2026-11-21 01:58:20 service.start FCREGISTRY
+2026-11-21 01:58:20 process.start NETSVC (104)
+2026-11-21 01:58:20 service.start NETSVC
+2026-11-21 01:58:20 boot complete
+2026-11-21 02:02:38 process.start EVENTLOG (102)
+2026-11-21 02:02:38 service.start EVENTLOG
+2026-11-21 02:02:38 process.start FCREGISTRY (103)
+2026-11-21 02:02:38 service.start FCREGISTRY
+2026-11-21 02:02:38 process.start NETSVC (104)
+2026-11-21 02:02:38 service.start NETSVC
+2026-11-21 02:02:38 boot complete
+2026-11-21 02:06:06 process.start EVENTLOG (102)
+2026-11-21 02:06:06 service.start EVENTLOG
+2026-11-21 02:06:06 process.start FCREGISTRY (103)
+2026-11-21 02:06:06 service.start FCREGISTRY
+2026-11-21 02:06:06 process.start NETSVC (104)
+2026-11-21 02:06:06 service.start NETSVC
+2026-11-21 02:06:06 boot complete
+2026-11-21 02:35:16 process.start EVENTLOG (102)
+2026-11-21 02:35:16 service.start EVENTLOG
+2026-11-21 02:35:16 process.start FCREGISTRY (103)
+2026-11-21 02:35:16 service.start FCREGISTRY
+2026-11-21 02:35:16 process.start NETSVC (104)
+2026-11-21 02:35:16 service.start NETSVC
+2026-11-21 02:35:16 boot complete
+2026-11-21 02:35:31 process.start EVENTLOG (102)
+2026-11-21 02:35:31 service.start EVENTLOG
+2026-11-21 02:35:31 process.start FCREGISTRY (103)
+2026-11-21 02:35:31 service.start FCREGISTRY
+2026-11-21 02:35:31 process.start NETSVC (104)
+2026-11-21 02:35:31 service.start NETSVC
+2026-11-21 02:35:31 boot complete
+2026-11-21 02:39:59 process.start EVENTLOG (102)
+2026-11-21 02:39:59 service.start EVENTLOG
+2026-11-21 02:39:59 process.start FCREGISTRY (103)
+2026-11-21 02:39:59 service.start FCREGISTRY
+2026-11-21 02:39:59 process.start NETSVC (104)
+2026-11-21 02:39:59 service.start NETSVC
+2026-11-21 02:39:59 boot complete
+2026-11-22 19:24:13 process.start EVENTLOG (102)
+2026-11-22 19:24:13 service.start EVENTLOG
+2026-11-22 19:24:13 process.start FCREGISTRY (103)
+2026-11-22 19:24:13 service.start FCREGISTRY
+2026-11-22 19:24:13 process.start NETSVC (104)
+2026-11-22 19:24:13 service.start NETSVC
+2026-11-22 19:24:13 boot complete
+2026-11-22 23:08:21 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:08:21 [DOS] INFO SERVICES: started EVENTLOG
+2026-11-22 23:08:21 [DOS] INFO SERVICES: started REGSVC
+2026-11-22 23:08:21 [DOS] INFO SERVICES: started FSMON
+2026-11-22 23:08:21 [DOS] INFO SERVICES: started NETSVC
+2026-11-22 23:08:21 [DOS] INFO SERVICES: started TIMESVC
+2026-11-22 23:08:21 [DOS] INFO SERVICES: started SEARCHIDX
+2026-11-22 23:15:43 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:15:43 [DOS] INFO SERVICES: started EVENTLOG
+2026-11-22 23:15:43 [DOS] INFO SERVICES: started REGSVC
+2026-11-22 23:15:43 [DOS] INFO SERVICES: started FSMON
+2026-11-22 23:15:43 [DOS] INFO SERVICES: started NETSVC
+2026-11-22 23:15:43 [DOS] INFO SERVICES: started TIMESVC
+2026-11-22 23:15:43 [DOS] INFO SERVICES: started SEARCHIDX
+2026-11-22 23:16:41 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:16:41 [DOS] INFO SERVICES: started EVENTLOG
+2026-11-22 23:16:41 [DOS] INFO SERVICES: started REGSVC
+2026-11-22 23:16:41 [DOS] INFO SERVICES: started FSMON
+2026-11-22 23:16:41 [DOS] INFO SERVICES: started NETSVC
+2026-11-22 23:16:41 [DOS] INFO SERVICES: started TIMESVC
+2026-11-22 23:16:41 [DOS] INFO SERVICES: started SEARCHIDX
+2026-11-22 23:17:20 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:17:21 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:17:22 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:17:23 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:17:24 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:17:25 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:17:26 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:17:27 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:17:28 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:17:29 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:17:30 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:17:31 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:17:32 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:17:33 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:17:34 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:17:35 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:17:36 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:17:37 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:17:38 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:17:39 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:17:40 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:17:41 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:17:42 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:17:43 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:17:44 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:17:45 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:17:46 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:17:47 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:17:48 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:17:49 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:17:50 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:17:51 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:17:52 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:17:53 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:17:54 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:17:55 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:17:56 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:17:57 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:17:58 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:17:59 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:18:00 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:18:01 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:18:02 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:18:03 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:18:04 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:18:05 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:18:06 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:18:07 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:18:08 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:18:09 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:18:10 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:18:11 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:18:12 [DOS] INFO BOOT: FreeCAS++ core initialised
+2026-11-22 23:18:14 process.start EVENTLOG (102)
+2026-11-22 23:18:14 service.start EVENTLOG
+2026-11-22 23:18:14 process.start FCREGISTRY (103)
+2026-11-22 23:18:14 service.start FCREGISTRY
+2026-11-22 23:18:14 process.start NETSVC (104)
+2026-11-22 23:18:14 service.start NETSVC
+2026-11-22 23:18:14 boot complete
+2026-11-24 05:42:27 process.start EVENTLOG (102)
+2026-11-24 05:42:27 service.start EVENTLOG
+2026-11-24 05:42:27 process.start FCREGISTRY (103)
+2026-11-24 05:42:27 service.start FCREGISTRY
+2026-11-24 05:42:27 process.start NETSVC (104)
+2026-11-24 05:42:27 service.start NETSVC
+2026-11-24 05:42:27 boot complete

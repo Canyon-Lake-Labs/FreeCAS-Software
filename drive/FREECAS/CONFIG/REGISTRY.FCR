@@ -1,0 +1,49 @@
+{
+ "Desktop": {
+  "Theme": "FreeCAS Classic",
+  "Wallpaper": "teal"
+ },
+ "Network": {
+  "Hostname": "FREECAS",
+  "Hosts": {
+   "localhost": "127.0.0.1"
+  }
+ },
+ "Packages": {},
+ "Services": {
+  "EVENTLOG": {
+   "state": "running"
+  },
+  "FCREGISTRY": {
+   "state": "running"
+  },
+  "FSMON": {
+   "state": "running"
+  },
+  "NETSVC": {
+   "state": "running"
+  },
+  "REGSVC": {
+   "state": "running"
+  },
+  "SEARCHIDX": {
+   "state": "running"
+  },
+  "TIMESVC": {
+   "state": "running"
+  }
+ },
+ "Shell": {
+  "Recent": [
+   "taskmgr",
+   "notepad"
+  ]
+ },
+ "System": {
+  "LastDiag": "2026-11-21 01:58:12",
+  "Name": "FreeCAS",
+  "Owner": "Canyon Lake Labs",
+  "Version": "1.0"
+ },
+ "Users": {}
+}

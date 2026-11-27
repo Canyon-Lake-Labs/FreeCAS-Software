@@ -1,0 +1,5 @@
+FROM debian:bookworm-slim
+RUN apt-get update && apt-get install -y --no-install-recommends \
+      g++ cmake make pkg-config libx11-dev libxext-dev libfreetype-dev libpng-dev \
+      zlib1g-dev libssl-dev fonts-dejavu-core \
+    && rm -rf /var/lib/apt/lists/*

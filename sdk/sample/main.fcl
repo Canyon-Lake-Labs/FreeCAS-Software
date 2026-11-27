@@ -1,0 +1,6 @@
+# Sample FCL program. Build a package:  FCPACK BUILD C:\SDK\SAMPLE C:\TEMP\SAMPLE.FCA
+LET total = 0
+FOR i = 1 TO 5
+  LET total = total + i
+ENDFOR
+PRINT "Sum 1..5 =", total

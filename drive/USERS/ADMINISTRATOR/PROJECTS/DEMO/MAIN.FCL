@@ -1,0 +1,2 @@
+SYSTEM "demo"
+PRINT "Hello from", SYSTEM.NAME(), SYSTEM.VERSION()

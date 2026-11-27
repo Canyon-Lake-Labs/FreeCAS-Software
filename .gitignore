@@ -1,0 +1,34 @@
+# Build output
+build/
+*.o
+*.a
+*.exe
+*.img
+*.vmdk
+*.iso
+*.zip
+
+# Fetched FreeDOS sources (GPLv2, not vendored)
+vendor/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Editors and OS
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Local secrets
+cloudflared.yml
+.env
+*.pem
+*.key
+
+# Local screenshots
+/shot*.png

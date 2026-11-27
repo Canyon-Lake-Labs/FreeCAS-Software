@@ -1,0 +1,37 @@
+FreeCAS CAS SDK REFERENCE  (version 1.2)
+
+WRITING CODE
+  EDIT file          line editor (H for help)
+  PY file.py         run a Python program (60 s, 512 MB, no child limits)
+  BASIC [file.bas]   BASIC interpreter: PRINT INPUT LET IF/THEN GOTO GOSUB
+                     RETURN FOR/NEXT END REM, RND() INT()
+  Notepad (in CAS)   edit any file graphically
+
+CAS APPS   put a .PY file in C:\CAS\APPS
+  NAME = "My App"
+  def main(desk): ...
+  Apps load when CAS starts and appear in the "User Apps" group.
+  A crash shows an Application Error box; it does not close CAS.
+
+CAS DESKTOPS   put a .PY file in C:\CAS\DESKTOPS
+  def build(desk): ...        replace Program Manager with your own UI
+  Start with:  CAS NAME       (CAS /LIST shows installed desktops)
+  desk.root   the Tk root window      desk.apps   dict name -> function
+  desk.launch(name)  start an app     desk.quit() exit CAS
+
+API   from casapi import *
+  tk                 tkinter
+  Win(desk, title, x, y, w, h)   draggable window; .body is its content frame,
+                     .close() closes it, .on_close is an optional callback
+  button(parent, text, command)  3D button        sunken(parent)  frame
+  message(desk, text)            message box
+  ask(desk, prompt, callback)    text prompt; callback(text)
+  icon(parent, text, command)    double-click icon
+  read(p) write(p, text) listdir(p)   files on C:\ (paths stay inside the drive)
+  path(p)            DOS path -> real path
+  colours GRAY WHITE BLACK NAVY TEAL DARK; fonts FONT BOLD MONO
+
+EXAMPLES   C:\CAS\APPS\HELLOAPP.PY  TODO.PY   C:\CAS\DESKTOPS\MINIMAL.PY
+           C:\GAMES\HILO.BAS  SQUARES.BAS
+
+NOTE  User code runs with the same access as FreeCAS itself. Only run code you trust.
