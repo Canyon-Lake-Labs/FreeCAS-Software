@@ -26,7 +26,7 @@ drives.
 ## How the two repositories fit
 
 ```
-Canyon-Lake-Labs/FreeCAS              Canyon-Lake-Labs/FreeCAS-Software  (this repo)
+Canyon-Lake-Labs/FreeCAS       Canyon-Lake-Labs/FreeCAS-Software  (this repo)
 ├── FreeDOS 1.4   GPLv2        ├── shell/    Python shell + desktops
 ├── FDCONFIG.SYS               ├── dos/      C++ desktop
 ├── FDAUTO.BAT                 ├── sdk/      app SDK
