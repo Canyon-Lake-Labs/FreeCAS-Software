@@ -3,6 +3,18 @@
 All notable changes to FreeCAS Software are recorded here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Added
+
+- Native 16-bit DOS shell in `dos/native/` (OpenWatcom). Builds `FREECAS.EXE`,
+  boots on the FreeCAS base, and implements `HELP`, `VER`, `CLS`, `ECHO`, `DIR`,
+  `CD`, `TYPE`, `DATE`, `TIME`, `ABOUT`, and `EXIT`, with line editing and
+  command history.
+- `make native` and `make payload` targets, and `dos/native/mkpayload.sh`.
+- Verified booting `FREECAS.EXE` on the FreeDOS base in QEMU
+  (`docs/freecas-dos-shell.png`).
+
 ## [2.0.0] — 2026-11-27
 
 ### Changed

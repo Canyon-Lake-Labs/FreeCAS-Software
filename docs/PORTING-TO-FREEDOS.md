@@ -3,6 +3,18 @@
 This is the real work behind "based on FreeDOS." It is a port, not a rename, and
 it is not finished. This document is the plan and the acceptance criteria.
 
+## Progress (2026-11-27)
+
+| Milestone | State |
+|---|---|
+| M0 — DOS toolchain | **Done.** OpenWatcom builds 16-bit `FREECAS.EXE`. |
+| M1 — text shell on FreeDOS | **Done.** `dos/native/` boots on the base and runs `DIR`, `CD`, `TYPE`, `VER`. |
+| M4 — native shell (text subset) | **Partial.** Command set is small; no FCL, registry, or users yet. |
+| M5 — bootable image | **Done.** The base builds an image with the payload and launches it. |
+| M1 (VESA), M2 (input), M3 (loop), M6 (net) | **Not started.** |
+
+The next real milestone is the VESA presenter, which unlocks the graphical desktop.
+
 ## Goal
 
 A FreeDOS 1.4 machine boots, runs `AUTOEXEC.BAT`, starts `FREECAS.EXE`, and lands
@@ -52,8 +64,9 @@ desktop and the native shell.
   DPMI provider can be used.
 
 Alternative: **OpenWatcom** for 16-bit real-mode builds. Smaller binaries and no
-DPMI extender, but the current codebase (C++17, exceptions, STL) does not fit
-16-bit real mode without significant rewrites. Do not start there.
+DPMI extender. The text shell in `dos/native/` uses OpenWatcom; the C++17 desktop
+does not fit 16-bit real mode without rewrites, so DJGPP remains the plan for the
+desktop.
 
 Alternative: **ia16-elf-gcc** for 16-bit. Same objection.
 

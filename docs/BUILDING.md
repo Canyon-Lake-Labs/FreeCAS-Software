@@ -64,13 +64,18 @@ python3 -m unittest discover -s tests -v
 
 ## DOS build
 
-The DOS port is **not finished**. The plan and acceptance criteria are in
-[`PORTING-TO-FREEDOS.md`](PORTING-TO-FREEDOS.md).
+The native text-mode shell lives in [`../dos/native/`](../dos/native/). It is a
+16-bit DOS program built with OpenWatcom.
 
-When a DOS build exists, it produces:
+```sh
+make native WATCOM=/path/to/openwatcom   # build dos/native/freecas.exe
+make payload                             # build + assemble build/payload
+```
+
+`build/payload` has the layout the base expects:
 
 ```
-payload/
+build/payload/
 └── FREECAS/
     └── BIN/
         └── FREECAS.EXE
@@ -81,11 +86,14 @@ Combine it with the base in the separate repository:
 ```sh
 git clone https://github.com/discovore/FreeCAS
 cd FreeCAS
-make image FREECAS_PAYLOAD=/path/to/payload
+make image FREECAS_PAYLOAD=/path/to/FreeCAS-Software/build/payload
 ```
 
 That builds `build/freecas-base.img` with FreeDOS plus your binary, and the base
 boot script launches `FREECAS.EXE` automatically.
+
+The graphical desktop still needs a VESA presenter; see
+[`PORTING-TO-FREEDOS.md`](PORTING-TO-FREEDOS.md).
 
 ## Troubleshooting
 

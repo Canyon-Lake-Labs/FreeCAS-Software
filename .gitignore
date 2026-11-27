@@ -1,6 +1,7 @@
 # Build output
 build/
 *.o
+*.obj
 *.a
 *.exe
 

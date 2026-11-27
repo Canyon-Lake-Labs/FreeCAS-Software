@@ -14,8 +14,14 @@ drives.
 |---|---|
 | Shell, `DESK98`, `CAS`, `TUI`, FCL, SDK | Working. Runs today in the hosted environment. |
 | FreeCAS++ desktop (`dos/`) | Working. Builds with CMake, renders on the CPU. |
-| Native DOS build of the userland | **Not finished.** See [`docs/PORTING-TO-FREEDOS.md`](docs/PORTING-TO-FREEDOS.md). |
+| Native DOS shell (`dos/native/`) | **Working (text mode).** Builds to `FREECAS.EXE`, boots on the FreeDOS base. |
+| Native DOS desktop | **Not finished.** The C++ desktop still needs a VESA presenter. |
 | FreeDOS base | **Separate repository.** This repo contains no FreeDOS code. |
+
+![FreeCAS Software 0.1 running on FreeDOS](docs/freecas-dos-shell.png)
+
+*The native `FREECAS.EXE` running on the FreeDOS base (QEMU): `VER`, `CD BIN`,
+`DIR`.*
 
 ## How the two repositories fit
 
@@ -94,14 +100,22 @@ Needs X11, Xext, FreeType, libpng, zlib, OpenSSL, and a C++17 compiler.
 
 ## Put it on the FreeDOS base
 
-The DOS port is not finished, so there is no `FREECAS.EXE` yet. Once it exists:
+A native text-mode shell already exists in `dos/native/`:
 
 ```sh
-# in the FreeCAS base repo
-make image FREECAS_PAYLOAD=/path/to/payload
+make payload          # builds FREECAS.EXE and assembles build/payload
 ```
 
-with the binary at `payload/FREECAS/BIN/FREECAS.EXE`. See
+Then, in the base repository:
+
+```sh
+make image FREECAS_PAYLOAD=/path/to/FreeCAS-Software/build/payload
+```
+
+The base launches `C:\FREECAS\BIN\FREECAS.EXE` automatically. See
+[`dos/native/README.md`](dos/native/README.md).
+
+The graphical desktops are not ported yet; that needs the VESA presenter in
 [`docs/PORTING-TO-FREEDOS.md`](docs/PORTING-TO-FREEDOS.md).
 
 ## Tests
