@@ -12,14 +12,14 @@ Every file in this repository that Canyon Lake Labs wrote is licensed under the
 This repository contains **no FreeDOS code**. FreeDOS, its kernel, FreeCOM, and
 the FreeDOS utilities are in the separate base repository:
 
-> <https://github.com/discovore/FreeCAS> (GPLv2)
+> <https://github.com/Canyon-Lake-Labs/FreeCAS> (GPLv2)
 
 ## Attribution required when redistributing the Work
 
 > FreeCAS Software — Free Compute Architectural System.
 > Copyright (c) 2026 Canyon Lake Labs.
 > Licensed under the Canyon Lake Labs License version 2.0.
-> Full license: <https://github.com/discovore/FreeCAS-Software/blob/main/LICENSE>
+> Full license: <https://github.com/Canyon-Lake-Labs/FreeCAS-Software/blob/main/LICENSE>
 > This distribution is not endorsed by Canyon Lake Labs.
 
 ## Third-party material

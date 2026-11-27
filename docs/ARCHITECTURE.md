@@ -17,7 +17,7 @@ repository.
 └──────────────────────────────────────────────────────────────┘
 ```
 
-Layer 0 and layer 1 are in [FreeCAS](https://github.com/discovore/FreeCAS),
+Layer 0 and layer 1 are in [FreeCAS](https://github.com/Canyon-Lake-Labs/FreeCAS),
 under GPLv2. This repository contains no FreeDOS code.
 
 ## Layer 2 — runtime

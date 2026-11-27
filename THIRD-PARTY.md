@@ -5,7 +5,7 @@ FreeDOS or any other third-party source. The dependencies below are used at buil
 time or linked at runtime; they are not part of this repository.
 
 **FreeDOS is not a dependency of this repository.** It is a separate project in a
-separate repository: <https://github.com/discovore/FreeCAS>. If you combine the
+separate repository: <https://github.com/Canyon-Lake-Labs/FreeCAS>. If you combine the
 userland with that base into one image, the FreeDOS parts remain GPLv2 and you
 must satisfy GPLv2 for them separately.
 

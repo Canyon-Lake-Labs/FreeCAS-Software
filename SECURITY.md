@@ -36,7 +36,7 @@ In scope:
 Out of scope for us:
 
 - the FreeDOS base, its configuration, and its image builder — those are in the
-  separate repository <https://github.com/discovore/FreeCAS>, under GPLv2
+  separate repository <https://github.com/Canyon-Lake-Labs/FreeCAS>, under GPLv2
 - vulnerabilities in FreeDOS itself — report those to the FreeDOS project
   (<https://www.freedos.org/>)
 - vulnerabilities in Debian packages, X11, or other third-party components —

@@ -22,7 +22,7 @@ as a brand for anything else.
 ## FreeDOS
 
 "FreeDOS" is the name of a separate, independent project. It lives in the separate
-base repository, <https://github.com/discovore/FreeCAS>, under GPLv2.
+base repository, <https://github.com/Canyon-Lake-Labs/FreeCAS>, under GPLv2.
 
 Canyon Lake Labs is not affiliated with, endorsed by, or sponsored by the FreeDOS
 project. This project's use of the name is descriptive only ("FreeCAS runs on

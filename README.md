@@ -4,7 +4,7 @@ The userland for **FreeCAS** (Free Compute Architectural System): the command
 shell, three desktops, the FCL language, the app SDK, and the default `C:`/`D:`/`E:`
 drives.
 
-> **Base OS:** [FreeCAS](https://github.com/discovore/FreeCAS) — FreeDOS 1.4, GPLv2.
+> **Base OS:** [FreeCAS](https://github.com/Canyon-Lake-Labs/FreeCAS) — FreeDOS 1.4, GPLv2.
 > **This repository:** Canyon Lake Labs License 2.0 (CLL-2.0) — source-available,
 > not open source. See [`LICENSING.md`](LICENSING.md).
 
@@ -26,7 +26,7 @@ drives.
 ## How the two repositories fit
 
 ```
-discovore/FreeCAS              discovore/FreeCAS-Software  (this repo)
+Canyon-Lake-Labs/FreeCAS              Canyon-Lake-Labs/FreeCAS-Software  (this repo)
 ├── FreeDOS 1.4   GPLv2        ├── shell/    Python shell + desktops
 ├── FDCONFIG.SYS               ├── dos/      C++ desktop
 ├── FDAUTO.BAT                 ├── sdk/      app SDK

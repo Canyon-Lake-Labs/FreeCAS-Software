@@ -84,7 +84,7 @@ build/payload/
 Combine it with the base in the separate repository:
 
 ```sh
-git clone https://github.com/discovore/FreeCAS
+git clone https://github.com/Canyon-Lake-Labs/FreeCAS
 cd FreeCAS
 make image FREECAS_PAYLOAD=/path/to/FreeCAS-Software/build/payload
 ```

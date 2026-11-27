@@ -42,7 +42,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Removed
 
 - FreeDOS configuration, fetch scripts, and image builder. They moved to
-  <https://github.com/discovore/FreeCAS>.
+  <https://github.com/Canyon-Lake-Labs/FreeCAS>.
 - `cloudflared.yml`. Tunnel credentials and IDs do not belong in a public repo.
 - Build artifacts and `__pycache__` from version control.
 

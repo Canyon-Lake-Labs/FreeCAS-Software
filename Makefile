@@ -30,7 +30,7 @@ payload:
 > ./dos/native/mkpayload.sh
 
 base:
-> @echo "FreeCAS base (FreeDOS 1.4, GPLv2): https://github.com/discovore/FreeCAS"
+> @echo "FreeCAS base (FreeDOS 1.4, GPLv2): https://github.com/Canyon-Lake-Labs/FreeCAS"
 
 clean:
 > rm -rf build

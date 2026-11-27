@@ -6,9 +6,9 @@ together, not by merging their code.
 
 | | This repository (`FreeCAS-Software`) | Base repository (`FreeCAS`) |
 |---|---|---|
-| **URL** | <https://github.com/discovore/FreeCAS-Software> | <https://github.com/discovore/FreeCAS> |
+| **URL** | <https://github.com/Canyon-Lake-Labs/FreeCAS-Software> | <https://github.com/Canyon-Lake-Labs/FreeCAS> |
 | **Contains** | shell, desktops, SDK, drives, docs | FreeDOS, boot config, image builder |
-| **License** | CLL-2.0 — [`LICENSE`](LICENSE) | GPLv2 — [`LICENSE`](https://github.com/discovore/FreeCAS/blob/main/LICENSE) |
+| **License** | CLL-2.0 — [`LICENSE`](LICENSE) | GPLv2 — [`LICENSE`](https://github.com/Canyon-Lake-Labs/FreeCAS/blob/main/LICENSE) |
 | **FreeDOS code inside** | none | yes |
 | **Canyon Lake Labs code inside** | all of it | none |
 | **Commercial use** | not allowed | allowed |
@@ -75,7 +75,7 @@ There is no arrangement where CLL-2.0 covers FreeDOS.
 - [`NOTICE.md`](NOTICE.md) — ownership of this repository
 - [`THIRD-PARTY.md`](THIRD-PARTY.md) — build/runtime dependencies
 - [`docs/TRADEMARKS.md`](docs/TRADEMARKS.md) — names and attribution
-- Base repo: <https://github.com/discovore/FreeCAS/blob/main/NOTICE.md>
+- Base repo: <https://github.com/Canyon-Lake-Labs/FreeCAS/blob/main/NOTICE.md>
 
 This is a plain-language explanation, not legal advice. Have counsel review it
 before relying on it.
