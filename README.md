@@ -28,6 +28,9 @@ container. It is not yet a program that runs on FreeDOS. Making it one is a port
 
 ## Licensing — two licenses, no overlap
 
+**Start here: [`LICENSING.md`](LICENSING.md).** It explains, in one page, which
+license covers which files and why FreeDOS cannot be put under CLL-2.0.
+
 FreeCAS is **not** a single-license project, and it cannot lawfully be one,
 because FreeDOS is GPLv2 and GPLv2 cannot be relicensed.
 
