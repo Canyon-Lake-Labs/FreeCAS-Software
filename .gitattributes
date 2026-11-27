@@ -1,13 +1,11 @@
-# Normalize text to LF in the repository. DOS-facing trees check out as CRLF.
+# Normalize text to LF in the repository. DOS drive contents check out as CRLF.
 * text=auto eol=lf
 
-# Files that FreeDOS reads directly: CRLF on checkout.
-freedos/** text eol=crlf
 drive/**   text eol=crlf
 drive_d/** text eol=crlf
 drive_e/** text eol=crlf
 
 # Binary assets.
-*.png  binary
-*.img  binary
-*.zip  binary
+*.png binary
+*.img binary
+*.zip binary

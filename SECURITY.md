@@ -5,7 +5,7 @@
 Email <support@canyonlakelabs.com> with:
 
 - the version or commit,
-- the component (`shell/`, `dos/`, a FreeDOS package, …),
+- the component (`shell/`, `dos/`, the container, …),
 - reproduction steps or a proof of concept,
 - the impact you believe it has.
 
@@ -31,11 +31,12 @@ In scope:
 - the FreeCAS shell (`shell/`)
 - the FreeCAS++ desktop (`dos/`)
 - the container image and entrypoint
-- the FreeDOS configuration files in `freedos/`
-- scripts in `scripts/`
+- the scripts in this repository
 
 Out of scope for us:
 
+- the FreeDOS base, its configuration, and its image builder — those are in the
+  separate repository <https://github.com/discovore/FreeCAS>, under GPLv2
 - vulnerabilities in FreeDOS itself — report those to the FreeDOS project
   (<https://www.freedos.org/>)
 - vulnerabilities in Debian packages, X11, or other third-party components —

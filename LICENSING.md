@@ -1,69 +1,81 @@
-# Licensing — two licenses, two scopes
+# Licensing — two repositories, two licenses
 
-FreeCAS is not licensed under one license. It cannot be. It contains two kinds of
-material, and each keeps its own license.
+FreeCAS is split into two repositories on purpose. Each holds one kind of
+material, under one license. They are combined by shipping two separate programs
+together, not by merging their code.
 
-| | Canyon Lake Labs material | FreeDOS material |
+| | This repository (`FreeCAS-Software`) | Base repository (`FreeCAS`) |
 |---|---|---|
-| **Files** | `shell/`, `dos/`, `sdk/`, `drive/`, `drive_d/`, `drive_e/`, `docs/`, `scripts/`, `freedos/`, `tests/`, `tools/` | `vendor/freedos/` (fetched at build time), FreeDOS binaries inside `build/freecas.img` |
-| **License** | Canyon Lake Labs License 2.0 — [`LICENSE`](LICENSE) | GNU GPL version 2 — [`third-party/GPL-2.0.txt`](third-party/GPL-2.0.txt) |
-| **Commercial use** | Not allowed | Allowed |
-| **Modify and publish** | Not allowed | Allowed |
-| **AI / ML use** | Not allowed | Not restricted by GPLv2 |
-| **Who owns it** | Canyon Lake Labs | FreeDOS project and upstream authors |
-| **Can Canyon Lake Labs relicense it?** | Yes | **No** |
+| **URL** | <https://github.com/discovore/FreeCAS-Software> | <https://github.com/discovore/FreeCAS> |
+| **Contains** | shell, desktops, SDK, drives, docs | FreeDOS, boot config, image builder |
+| **License** | CLL-2.0 — [`LICENSE`](LICENSE) | GPLv2 — [`LICENSE`](https://github.com/discovore/FreeCAS/blob/main/LICENSE) |
+| **FreeDOS code inside** | none | yes |
+| **Canyon Lake Labs code inside** | all of it | none |
+| **Commercial use** | not allowed | allowed |
+| **Publish modified versions** | not allowed | allowed |
+| **AI / ML use** | not allowed | not restricted by GPLv2 |
 
-## Why FreeDOS cannot be put under CLL-2.0
+## Why they are separate
 
-GPLv2 sections 2 and 6 say that a work derived from GPLv2 code must be
-distributed under GPLv2, with the same freedoms, and that you may not add
-restrictions. CLL-2.0 forbids commercial use, forbids publishing modified
-versions, and forbids AI use. Those restrictions cannot be applied to FreeDOS.
-Trying would be copyright infringement, and the added restrictions would be void.
+GPLv2 sections 2 and 6 require that a work derived from GPLv2 code stay GPLv2 and
+carry no extra restrictions. CLL-2.0 bans commercial use, published
+modifications, and AI use. Those terms cannot attach to FreeDOS.
 
-So "FreeDOS base is GPLv2, my software is CLL-2.0" is not a compromise. It is the
-only lawful arrangement.
+Splitting the repositories makes the boundary physical: this repo has no FreeDOS
+code, and the base repo has no userland code. The combined image is **aggregation**
+of two separate programs, which both licenses allow.
 
-## Why your code can still be CLL-2.0
+## What CLL-2.0 covers here
 
-Your code is **not a derivative of FreeDOS**. It is a separate program that runs
-on FreeDOS and calls DOS interrupts — the same way any DOS application runs on
-any DOS. That is *aggregation* (two separate programs shipped together), not
-*derivation* (one work built from another's code).
+Every original file in this repository: `shell/`, `dos/`, `sdk/`, `drive/`,
+`drive_d/`, `drive_e/`, `tests/`, `tools/`, `docs/`, the Docker packaging, and the
+documentation. See [`NOTICE.md`](NOTICE.md).
 
-The line is crossed only if you:
+What you may do:
 
-- copy FreeDOS code into `shell/` or `dos/`,
-- link CLL code into `KERNEL.SYS` or `COMMAND.COM`, or
-- modify FreeDOS and try to ship the modification under CLL-2.0.
+- Run and study it for personal, non-commercial use.
+- Redistribute an exact, unmodified copy for free, with the source and this
+  license.
+- Modify it privately, on your own devices.
 
-Any of those makes the combined work GPLv2. Don't do them.
+What you may not do:
 
-## When you publish an image
+- Use it commercially, in any organization, including evaluation.
+- Publish, host, or distribute a modified version, a patch, or a fork.
+- Use it for AI/ML training, datasets, embeddings, or agents.
+- Rebrand it or relicense it.
 
-Both licenses apply to different parts of the same download:
+## What GPLv2 covers in the base repo
 
-- **FreeDOS parts** — provide the GPLv2 text, keep the notices, and provide the
-  corresponding source (or a valid written offer). Users may use, modify, and
-  redistribute these parts, including commercially.
-- **CLL parts** — include `LICENSE` and `NOTICE.md`, keep them unmodified, and do
-  not charge for them.
+FreeDOS, its kernel, FreeCOM, the utilities, and the base configuration. You may
+use, modify, and redistribute those, including commercially, under GPLv2.
 
-You can satisfy both at once. You cannot use one to cancel the other.
+## How they combine at runtime
+
+The base launches `C:\FREECAS\BIN\FREECAS.EXE` if it exists. That is the entire
+interface. The userland calls DOS interrupts like any DOS program; it is not
+linked into FreeDOS.
+
+Do not:
+
+- copy FreeDOS code into this repository,
+- link this code into `KERNEL.SYS` or `COMMAND.COM`,
+- put CLL-2.0 terms on anything in the base repository.
+
+Any of those breaks the boundary and makes the combined work GPLv2.
 
 ## If you want one license for everything
 
-The only lawful single-license option is **GPLv2 for the whole project** — which
-means dropping CLL-2.0 for the FreeCAS layer. The other option is to stop using
-FreeDOS and ship your own base. There is no third option that puts CLL-2.0 on
-FreeDOS.
+The only lawful single-license option is **GPLv2 for both repositories** — which
+means dropping CLL-2.0 for this userland. The other option is a non-FreeDOS base.
+There is no arrangement where CLL-2.0 covers FreeDOS.
 
 ## Files that state this
 
-- [`NOTICE.md`](NOTICE.md) — the file-by-file ownership map
-- [`THIRD-PARTY.md`](THIRD-PARTY.md) — every third-party component and its license
-- [`docs/LICENSE-MAP.md`](docs/LICENSE-MAP.md) — the reasoning for developers
-- [`third-party/README.md`](third-party/README.md) — the license-text index
+- [`NOTICE.md`](NOTICE.md) — ownership of this repository
+- [`THIRD-PARTY.md`](THIRD-PARTY.md) — build/runtime dependencies
+- [`docs/TRADEMARKS.md`](docs/TRADEMARKS.md) — names and attribution
+- Base repo: <https://github.com/discovore/FreeCAS/blob/main/NOTICE.md>
 
-This document is a plain-language explanation, not legal advice. Have counsel
-review it before you rely on it.
+This is a plain-language explanation, not legal advice. Have counsel review it
+before relying on it.

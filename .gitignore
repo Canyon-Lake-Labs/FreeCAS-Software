@@ -3,13 +3,6 @@ build/
 *.o
 *.a
 *.exe
-*.img
-*.vmdk
-*.iso
-*.zip
-
-# Fetched FreeDOS sources (GPLv2, not vendored)
-vendor/
 
 # Python
 __pycache__/
@@ -25,10 +18,6 @@ venv/
 .vscode/
 
 # Local secrets
-cloudflared.yml
 .env
 *.pem
 *.key
-
-# Local screenshots
-/shot*.png

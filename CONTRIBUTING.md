@@ -26,8 +26,10 @@ work; it is a consequence of the license.
 - Code patches, diffs, or pull requests.
 - Anything that requires us to accept a contributor license agreement, because we
   are not accepting contributions.
-- Requests to relicense FreeDOS. We cannot; it is not ours.
-- Requests to apply CLL-2.0 to FreeDOS or GPLv2 to the FreeCAS layer.
+- Requests to relicense FreeDOS. We cannot; it is not ours, and it is in the
+  separate base repository.
+- Requests to apply CLL-2.0 to FreeDOS or GPLv2 to the FreeCAS userland. The two
+  repositories are separate on purpose.
 
 ## If you already sent a patch
 

@@ -3,10 +3,12 @@
 ## FreeCAS
 
 "FreeCAS" and "Free Compute Architectural System" are names used by Canyon Lake
-Labs for this project. CLL-2.0 does not grant a trademark license. You may use
-the name only to refer truthfully to this project, for example:
+Labs for this project and its userland. CLL-2.0 does not grant a trademark
+license. You may use the name only to refer truthfully to this project, for
+example:
 
-> This is an unmodified copy of FreeCAS, Copyright (c) 2026 Canyon Lake Labs.
+> This is an unmodified copy of FreeCAS Software, Copyright (c) 2026 Canyon Lake
+> Labs.
 
 You may not use "FreeCAS" as the name of a fork, product, service, company, or
 domain, or in a way that suggests endorsement.
@@ -19,9 +21,12 @@ as a brand for anything else.
 
 ## FreeDOS
 
-"FreeDOS" is the name of a separate, independent project. Canyon Lake Labs is not
-affiliated with, endorsed by, or sponsored by the FreeDOS project, and this
-project's use of the name is descriptive only ("FreeCAS runs on FreeDOS").
+"FreeDOS" is the name of a separate, independent project. It lives in the separate
+base repository, <https://github.com/discovore/FreeCAS>, under GPLv2.
+
+Canyon Lake Labs is not affiliated with, endorsed by, or sponsored by the FreeDOS
+project. This project's use of the name is descriptive only ("FreeCAS runs on
+FreeDOS").
 
 Do not describe FreeCAS as "the official FreeDOS desktop," "FreeDOS Pro," or
 anything that implies the FreeDOS project produced or approved it.

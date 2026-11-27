@@ -194,7 +194,7 @@ names normalized to 8.3 where needed.
 | M2 | DOS input | Keyboard and mouse drive the WM |
 | M3 | Cooperative loop | Desktop runs 10 minutes without hanging |
 | M4 | Native shell | `DIR`, `CD`, `COPY`, `TYPE`, `FCLRUN` work |
-| M5 | Bootable image | `mkimage.sh` produces an image that boots to FreeCAS |
+| M5 | Bootable image | the base repo's `make image FREECAS_PAYLOAD=…` boots to FreeCAS |
 | M6 | Optional: mTCP | `PING` works on a DOS build |
 
 ## Test matrix
