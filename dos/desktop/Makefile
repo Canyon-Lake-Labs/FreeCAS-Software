@@ -16,7 +16,7 @@ TARGET  = freecas.exe
 all: $(TARGET)
 
 $(TARGET): $(OBJS)
-> WATCOM="$(WATCOM)" $(LK) "@$(WATCOM)/binl/wlink.lnk" system dos name $@ file {$(OBJS)} library clibl,mathl libpath "$(WATCOM)/lib286/dos" option stack=16384
+> WATCOM="$(WATCOM)" $(LK) "@$(WATCOM)/binl/wlink.lnk" system dos name $@ file {$(OBJS)} library clibl libpath "$(WATCOM)/lib286/dos" option stack=16384
 
 src/%.obj: src/%.c src/gfx.h
 > $(CC) $(CFLAGS) -i="$(WATCOM)/h" -fo=$@ $<

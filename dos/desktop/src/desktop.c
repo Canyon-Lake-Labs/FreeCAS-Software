@@ -7,7 +7,6 @@
 #include <conio.h>
 #include <direct.h>
 #include <dos.h>
-#include <math.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -785,11 +784,27 @@ typedef struct {
     int last_sec;
 } Clock;
 
+static const signed char sin60[60] = {
+       0,   10,   21,   31,   41,   50,   59,   67,   74,   81,
+      87,   91,   95,   98,   99,  100,   99,   98,   95,   91,
+      87,   81,   74,   67,   59,   50,   41,   31,   21,   10,
+       0,  -10,  -21,  -31,  -41,  -50,  -59,  -67,  -74,  -81,
+     -87,  -91,  -95,  -98,  -99, -100,  -99,  -98,  -95,  -91,
+     -87,  -81,  -74,  -67,  -59,  -50,  -41,  -31,  -21,  -10,
+};
+static const signed char cos60[60] = {
+     100,   99,   98,   95,   91,   87,   81,   74,   67,   59,
+      50,   41,   31,   21,   10,    0,  -10,  -21,  -31,  -41,
+     -50,  -59,  -67,  -74,  -81,  -87,  -91,  -95,  -98,  -99,
+    -100,  -99,  -98,  -95,  -91,  -87,  -81,  -74,  -67,  -59,
+     -50,  -41,  -31,  -21,  -10,    0,   10,   21,   31,   41,
+      50,   59,   67,   74,   81,   87,   91,   95,   98,   99,
+};
+
 static void clock_draw(Window *w)
 {
     struct dostime_t t;
-    int cx, cy, i, x, y;
-    double a;
+    int cx, cy, i, x, y, idx;
     char buf[20];
 
     (void)w;
@@ -800,18 +815,18 @@ static void clock_draw(Window *w)
     gfx_circle(cx, cy, 58, C_BLACK);
     gfx_circle(cx, cy, 57, C_BLACK);
     for (i = 0; i < 12; i++) {
-        a = i * 3.14159265 / 6.0;
-        x = cx + (int)(52 * sin(a));
-        y = cy - (int)(52 * cos(a));
+        idx = i * 5;
+        x = cx + 52 * sin60[idx] / 100;
+        y = cy - 52 * cos60[idx] / 100;
         gfx_pixel(x, y, C_BLACK);
         gfx_pixel(x + 1, y, C_BLACK);
     }
-    a = (t.hour % 12) * 3.14159265 / 6.0 + t.minute * 3.14159265 / 360.0;
-    gfx_line(cx, cy, cx + (int)(28 * sin(a)), cy - (int)(28 * cos(a)), C_BLUE);
-    a = t.minute * 3.14159265 / 30.0;
-    gfx_line(cx, cy, cx + (int)(44 * sin(a)), cy - (int)(44 * cos(a)), C_BLACK);
-    a = t.second * 3.14159265 / 30.0;
-    gfx_line(cx, cy, cx + (int)(48 * sin(a)), cy - (int)(48 * cos(a)), C_RED);
+    idx = ((t.hour % 12) * 5 + t.minute / 12) % 60;
+    gfx_line(cx, cy, cx + 28 * sin60[idx] / 100, cy - 28 * cos60[idx] / 100, C_BLUE);
+    idx = t.minute % 60;
+    gfx_line(cx, cy, cx + 44 * sin60[idx] / 100, cy - 44 * cos60[idx] / 100, C_BLACK);
+    idx = t.second % 60;
+    gfx_line(cx, cy, cx + 48 * sin60[idx] / 100, cy - 48 * cos60[idx] / 100, C_RED);
     sprintf(buf, "%02u:%02u:%02u", (unsigned)t.hour, (unsigned)t.minute, (unsigned)t.second);
     gfx_text_center(CLX(w), CLY(w) + 140, CLW(w), buf, C_BLACK, C_WHITE);
 }
