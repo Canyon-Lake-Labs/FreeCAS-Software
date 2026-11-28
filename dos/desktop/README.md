@@ -56,6 +56,19 @@ The base boot script launches `C:\FREECAS\BIN\FREECAS.EXE`.
 | flag in Minesweeper | right-click |
 | back to FreeCOM | File → Exit Windows |
 
+## Roadmap
+
+Windows 3.1 conventions worth adding next:
+
+- Program Manager groups with drag-and-drop program items
+- File Manager with a drive bar, directory tree, and file associations
+- Control Panel: colours, desktop pattern, mouse speed, sound
+- Write/Paint, Cardfile, Calendar, Terminal
+- Clipboard and app-to-app messaging
+- VESA 640×480×256 / 800×600 for more colours
+- PC speaker sounds and a screensaver
+- `INT 10h AX=1130h` font fallback for non-standard VGA BIOSes
+
 ## Limitations
 
 - 640×480×16 only. No VESA or high-colour modes yet.
