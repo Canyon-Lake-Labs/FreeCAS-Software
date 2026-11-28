@@ -1,0 +1,4 @@
+src/desktop.c(361): Warning! W303: Parameter 'btn' has been defined, but not referenced
+src/desktop.c(404): Warning! W303: Parameter 'w' has been defined, but not referenced
+src/desktop.c(937): Warning! W303: Parameter 'mx' has been defined, but not referenced
+src/desktop.c(428): Warning! W202: Symbol 'menu_titles' has been defined, but not referenced

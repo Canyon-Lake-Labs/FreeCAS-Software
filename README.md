@@ -14,9 +14,17 @@ drives.
 |---|---|
 | Shell, `DESK98`, `CAS`, `TUI`, FCL, SDK | Working. Runs today in the hosted environment. |
 | FreeCAS++ desktop (`dos/`) | Working. Builds with CMake, renders on the CPU. |
-| Native DOS shell (`dos/native/`) | **Working (text mode).** Builds to `FREECAS.EXE`, boots on the FreeDOS base. |
-| Native DOS desktop | **Not finished.** The C++ desktop still needs a VESA presenter. |
+| Native DOS desktop (`dos/desktop/`) | **Working.** VGA 640×480, window manager, Program Manager, apps. |
+| Native DOS text shell (`dos/native/`) | **Working.** `FCSHELL.EXE`, boots on the FreeDOS base. |
 | FreeDOS base | **Separate repository.** This repo contains no FreeDOS code. |
+
+![FreeCAS Desktop on FreeDOS](docs/freecas-desktop.png)
+
+*The native `FREECAS.EXE` desktop on the FreeDOS base (QEMU).*
+
+![Notepad open](docs/freecas-notepad.png)
+
+*Notepad, opened from Program Manager, with the window manager and status bar.*
 
 ![FreeCAS Software 0.1 running on FreeDOS](docs/freecas-dos-shell.png)
 
@@ -52,6 +60,8 @@ FreeCAS-Software/
 ├── THIRD-PARTY.md           build/runtime dependencies
 ├── shell/                   shell, DESK98, CAS, TUI, FCL, tools (Python)
 ├── dos/                     FreeCAS++ core, DGE renderer, WM, apps (C++17)
+│   ├── desktop/             VGA mode 12h desktop (OpenWatcom)
+│   └── native/              text shell (OpenWatcom)
 ├── sdk/                     app SDK and samples
 ├── drive/                   C: drive (drive_d/ = D:, drive_e/ = E:)
 ├── tests/                   Python test suite
@@ -100,10 +110,10 @@ Needs X11, Xext, FreeType, libpng, zlib, OpenSSL, and a C++17 compiler.
 
 ## Put it on the FreeDOS base
 
-A native text-mode shell already exists in `dos/native/`:
+The native desktop and text shell live in `dos/desktop/` and `dos/native/`:
 
 ```sh
-make payload          # builds FREECAS.EXE and assembles build/payload
+make payload          # builds FREECAS.EXE and FCSHELL.EXE, assembles build/payload
 ```
 
 Then, in the base repository:
@@ -112,11 +122,9 @@ Then, in the base repository:
 make image FREECAS_PAYLOAD=/path/to/FreeCAS-Software/build/payload
 ```
 
-The base launches `C:\FREECAS\BIN\FREECAS.EXE` automatically. See
-[`dos/native/README.md`](dos/native/README.md).
-
-The graphical desktops are not ported yet; that needs the VESA presenter in
-[`docs/PORTING-TO-FREEDOS.md`](docs/PORTING-TO-FREEDOS.md).
+The base launches `C:\FREECAS\BIN\FREECAS.EXE` automatically. `FCSHELL.EXE` is
+the text-mode fallback. See [`dos/desktop/README.md`](dos/desktop/README.md)
+and [`dos/native/README.md`](dos/native/README.md).
 
 ## Tests
 

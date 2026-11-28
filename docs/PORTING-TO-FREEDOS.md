@@ -7,11 +7,13 @@ it is not finished. This document is the plan and the acceptance criteria.
 
 | Milestone | State |
 |---|---|
-| M0 — DOS toolchain | **Done.** OpenWatcom builds 16-bit `FREECAS.EXE`. |
-| M1 — text shell on FreeDOS | **Done.** `dos/native/` boots on the base and runs `DIR`, `CD`, `TYPE`, `VER`. |
-| M4 — native shell (text subset) | **Partial.** Command set is small; no FCL, registry, or users yet. |
-| M5 — bootable image | **Done.** The base builds an image with the payload and launches it. |
-| M1 (VESA), M2 (input), M3 (loop), M6 (net) | **Not started.** |
+| M0 — DOS toolchain | **Done.** OpenWatcom builds 16-bit binaries. |
+| M1 — text shell on FreeDOS | **Done.** `dos/native/FCSHELL.EXE` runs `DIR`, `CD`, `TYPE`, `VER`. |
+| M2 — graphical desktop | **Done.** `dos/desktop/FREECAS.EXE` is a VGA mode 12h desktop with a window manager and apps. |
+| M3 — mouse and keyboard | **Done.** INT 33h via CuteMouse; BIOS keyboard. |
+| M4 — bootable image | **Done.** The base builds an image with the payload and launches it. |
+| VESA / high colour | **Not started.** Mode 12h is 640×480×16. |
+| Networking (mTCP) | **Not started.** |
 
 The next real milestone is the VESA presenter, which unlocks the graphical desktop.
 

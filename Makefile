@@ -8,8 +8,9 @@ help:
 > @echo "  make test       run the Python test suite"
 > @echo "  make shell      run the FreeCAS shell (needs a terminal)"
 > @echo "  make build-dos  build the C++ desktop (needs X11, FreeType, libpng, OpenSSL)"
-> @echo "  make native     build the 16-bit DOS shell (needs OpenWatcom, WATCOM=...)"
-> @echo "  make payload    build FREECAS.EXE and assemble build/payload"
+> @echo "  make native     build the 16-bit DOS text shell"
+> @echo "  make desktop    build the VGA mode 12h desktop"
+> @echo "  make payload    build FREECAS.EXE + FCSHELL.EXE and assemble build/payload"
 > @echo "  make base       print the URL of the GPL FreeDOS base repository"
 > @echo "  make clean      remove build output"
 
@@ -25,6 +26,9 @@ build-dos:
 
 native:
 > $(MAKE) -C dos/native WATCOM="$(WATCOM)"
+
+desktop:
+> $(MAKE) -C dos/desktop WATCOM="$(WATCOM)"
 
 payload:
 > ./dos/native/mkpayload.sh

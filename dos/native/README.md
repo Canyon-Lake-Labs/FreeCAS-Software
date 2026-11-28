@@ -33,7 +33,7 @@ Install [OpenWatcom v2](https://github.com/open-watcom/open-watcom-v2) and point
 make WATCOM=/path/to/openwatcom
 ```
 
-Output: `freecas.exe` (16-bit MZ, small memory model, 8086-compatible).
+Output: `fcshell.exe` (16-bit MZ, small memory model, 8086-compatible).
 
 ## Build on FreeDOS
 

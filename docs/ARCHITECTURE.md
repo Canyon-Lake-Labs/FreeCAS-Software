@@ -78,6 +78,15 @@ Dockerfile → entrypoint.sh
         FREECAS_BOOT=modern  → ./dos --size 1280x800
 ```
 
+## Native DOS build
+
+`dos/desktop/` is the graphical desktop: VGA mode 12h, a planar RAM back buffer,
+INT 33h mouse, a window manager, Program Manager, and apps. `dos/native/` is the
+text shell. Both are 16-bit OpenWatcom binaries and run on the FreeDOS base.
+
+The desktop is the default boot target (`C:\FREECAS\BIN\FREECAS.EXE`); the text
+shell is `FCSHELL.EXE`.
+
 ## Boot flow — on the FreeDOS base
 
 ```

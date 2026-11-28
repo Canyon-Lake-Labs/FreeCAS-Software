@@ -12,7 +12,7 @@ CC      = $(WATCOM)/binl/wcc
 LK      = $(WATCOM)/binl/wlink
 CFLAGS  = -ms -0 -zq -bt=dos -os -w3
 OBJS    = src/main.obj src/line.obj src/cmds.obj
-TARGET  = freecas.exe
+TARGET  = fcshell.exe
 
 .PHONY: all clean
 

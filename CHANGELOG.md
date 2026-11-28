@@ -7,13 +7,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
-- Native 16-bit DOS shell in `dos/native/` (OpenWatcom). Builds `FREECAS.EXE`,
-  boots on the FreeCAS base, and implements `HELP`, `VER`, `CLS`, `ECHO`, `DIR`,
-  `CD`, `TYPE`, `DATE`, `TIME`, `ABOUT`, and `EXIT`, with line editing and
-  command history.
-- `make native` and `make payload` targets, and `dos/native/mkpayload.sh`.
-- Verified booting `FREECAS.EXE` on the FreeDOS base in QEMU
-  (`docs/freecas-dos-shell.png`).
+- **Native graphical desktop** in `dos/desktop/`: VGA mode 12h (640×480, 16
+  colours), planar back buffer, window manager, Program Manager with menus and
+  groups, and File Manager, Notepad, Calculator, Clock, Minesweeper, and About.
+  Mouse via INT 33h/CuteMouse; keyboard navigation; minimise/close/drag.
+- `make payload` now builds both `FREECAS.EXE` (desktop) and `FCSHELL.EXE`
+  (text shell). The native shell was renamed to `FCSHELL.EXE`.
+- Screenshots: `docs/freecas-desktop.png`, `docs/freecas-notepad.png`.
+- Native 16-bit DOS shell in `dos/native/` (OpenWatcom).
 
 ## [2.0.0] — 2026-11-27
 
